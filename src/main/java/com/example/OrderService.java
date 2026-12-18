@@ -1,6 +1,7 @@
 package com.example;
 
 public class OrderService {
+	// Updated to demonstrate automatic CI testing
     private final PaymentGateway gateway;
 
     public OrderService(PaymentGateway gateway) {
